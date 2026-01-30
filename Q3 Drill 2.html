@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 Drill 2</title>
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <style>
+        body {
+      background-color: #e382d7; 
+      
+    }
+    </style>
+
+
+
+    <div class="container bg-dark">
+        <h1 class=" fst-italitc text-center text-light" id="chishiya6"></h1>
+    </div>
+    <br>
+
+
+    <details class="ontoggle">
+    <summary>Instructions</summary>
+    <p id='instruct'></p>
+ </details> 
+
+
+ <div-class"container-fluid bg-info text-center" </div>
+ <br> 
+<form action="instruct">Enter Number</label>
+  <input type="number" id="bum1" class="form-control"
+  placeholder="Type Here..." required>
+
+  <button type="submit" class="btn type-info"
+  onclick="calc()">calculate</button>
+
+
+</form>
+<script>
+
+     document.getElementById('instruct').innerHTML="Enter a number and this calculator with add it to 67.";
+
+    function calc(){
+    var num1 = document.getElementById('bum1').value;
+    var sum = Number(num1) + 67;
+    var compare = Number(num1) === sum;
+
+    alert('the sum is: ' + sum + "/in" + "is the number equal type and value to its sum? " + compare);
+
+  }
+</script>
+     
+
+
+</body>
+</html>
